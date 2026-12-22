@@ -1,0 +1,57 @@
+--- D-dogrulama_seri.csv
+Geri bulma (SDE >= 7.0, |P/P_g - 1| < 0,005):
+  senaryo        S/N       bulundu  harmonik  toplam   oran
+  gezegen        5-10           12         0      22   0.55
+  gezegen        10-15          26         0      30   0.87
+  gezegen        15-25          48         0      49   0.98
+  gezegen        tümü           86         0     101   0.85
+  aktif_gezegen  5-10            0         0       5   0.00
+  aktif_gezegen  10-15           5         0       6   0.83
+  aktif_gezegen  15-25           4         0      12   0.33
+  aktif_gezegen  tümü            9         0      23   0.39
+  hepsi          5-10           12         0      27   0.44
+  hepsi          10-15          31         0      36   0.86
+  hepsi          15-25          52         0      61   0.85
+  hepsi          tümü           95         0     124   0.77
+  Yanlış alarm (sinyalsiz yıldızda SDE >= 7.0): 1/70
+  Örten çift: 27/27 tanesi tek/çift, ikincil ya da derinlik ölçütüyle işaretlendi
+  Sistematik: 14/19 tanesinde momentum boşaltma periyodu (veya harmoniği) bulundu
+OZET geri_bulma=0.766 yanlis_alarm=0.014
+--- ../sonuc/D_adaylar.csv
+Geri bulma (SDE >= 7.0, |P/P_g - 1| < 0,005):
+  senaryo        S/N       bulundu  harmonik  toplam   oran
+  gezegen        5-10           12         0      22   0.55
+  gezegen        10-15          26         0      30   0.87
+  gezegen        15-25          48         0      49   0.98
+  gezegen        tümü           86         0     101   0.85
+  aktif_gezegen  5-10            0         0       5   0.00
+  aktif_gezegen  10-15           5         0       6   0.83
+  aktif_gezegen  15-25           4         0      12   0.33
+  aktif_gezegen  tümü            9         0      23   0.39
+  hepsi          5-10           12         0      27   0.44
+  hepsi          10-15          31         0      36   0.86
+  hepsi          15-25          52         0      61   0.85
+  hepsi          tümü           95         0     124   0.77
+  Yanlış alarm (sinyalsiz yıldızda SDE >= 7.0): 1/70
+  Örten çift: 27/27 tanesi tek/çift, ikincil ya da derinlik ölçütüyle işaretlendi
+  Sistematik: 14/19 tanesinde momentum boşaltma periyodu (veya harmoniği) bulundu
+OZET geri_bulma=0.766 yanlis_alarm=0.014
+--- ../sonuc/D_adaylar_onbin10.csv
+Geri bulma (SDE >= 7.0, |P/P_g - 1| < 0,005):
+  senaryo        S/N       bulundu  harmonik  toplam   oran
+  gezegen        5-10           12         0      22   0.55
+  gezegen        10-15          26         0      30   0.87
+  gezegen        15-25          48         0      49   0.98
+  gezegen        tümü           86         0     101   0.85
+  aktif_gezegen  5-10            0         0       5   0.00
+  aktif_gezegen  10-15           5         0       6   0.83
+  aktif_gezegen  15-25           4         0      12   0.33
+  aktif_gezegen  tümü            9         0      23   0.39
+  hepsi          5-10           12         0      27   0.44
+  hepsi          10-15          31         0      36   0.86
+  hepsi          15-25          52         0      61   0.85
+  hepsi          tümü           95         0     124   0.77
+  Yanlış alarm (sinyalsiz yıldızda SDE >= 7.0): 1/70
+  Örten çift: 27/27 tanesi tek/çift, ikincil ya da derinlik ölçütüyle işaretlendi
+  Sistematik: 14/19 tanesinde momentum boşaltma periyodu (veya harmoniği) bulundu
+OZET geri_bulma=0.766 yanlis_alarm=0.014

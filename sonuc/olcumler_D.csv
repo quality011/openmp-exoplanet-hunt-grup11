@@ -1,0 +1,3 @@
+problem,yontem,girdi,p,derleyici,places,bind,sure_s,metrik_adi,metrik,dogru,makine,zaman
+kolektif_otegezegen,task_taskloop,D-dogrulama.lcb,4,gcc-13.3,cores,close,39.771853,yildiz/s,6.03442,1,vm,2026-12-20T16:33:46
+kolektif_otegezegen,task_taskloop,D-dogrulama.lcb,4,gcc-13.3,cores,close,18.282486,yildiz/s,13.1273,1,vm,2026-12-20T16:35:38
