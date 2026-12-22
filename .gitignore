@@ -11,3 +11,7 @@ __pycache__/
 toi.csv
 grup*_tic.txt
 katalog_*.csv
+kod/bls_paralel_*
+*_par.csv
+kod/vec_rapor.txt
+kod/bls_seri_clang
