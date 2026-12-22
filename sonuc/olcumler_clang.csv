@@ -1,0 +1,13 @@
+problem,yontem,girdi,p,derleyici,places,bind,sure_s,metrik_adi,metrik,dogru,makine,zaman
+kolektif_otegezegen,seri,G1-ffi.lcb,1,clang-18.1,cores,close,9.917025,yildiz/s,6.45355,1,vm,2026-12-20T16:21:44
+kolektif_otegezegen,task_taskloop,G1-ffi.lcb,1,clang-18.1,cores,close,6.804511,yildiz/s,9.40553,1,vm,2026-12-20T16:22:25
+kolektif_otegezegen,task_taskloop,G1-ffi.lcb,2,clang-18.1,cores,close,4.039035,yildiz/s,15.8454,1,vm,2026-12-20T16:22:50
+kolektif_otegezegen,task_taskloop,G1-ffi.lcb,4,clang-18.1,cores,close,2.077737,yildiz/s,30.8027,1,vm,2026-12-20T16:23:03
+kolektif_otegezegen,seri,G2-karisik.lcb,1,clang-18.1,cores,close,16.584426,yildiz/s,0.48238,1,vm,2026-12-20T16:24:50
+kolektif_otegezegen,task_taskloop,G2-karisik.lcb,1,clang-18.1,cores,close,13.580779,yildiz/s,0.589068,1,vm,2026-12-20T16:26:15
+kolektif_otegezegen,task_taskloop,G2-karisik.lcb,2,clang-18.1,cores,close,7.336100,yildiz/s,1.0905,1,vm,2026-12-20T16:26:58
+kolektif_otegezegen,task_taskloop,G2-karisik.lcb,4,clang-18.1,cores,close,3.151803,yildiz/s,2.53823,1,vm,2026-12-20T16:27:17
+kolektif_otegezegen,seri,G3-uzun.lcb,1,clang-18.1,cores,close,10.008563,yildiz/s,0.0999144,1,vm,2026-12-20T16:28:15
+kolektif_otegezegen,task_taskloop,G3-uzun.lcb,1,clang-18.1,cores,close,7.185721,yildiz/s,0.139165,1,vm,2026-12-20T16:28:55
+kolektif_otegezegen,task_taskloop,G3-uzun.lcb,2,clang-18.1,cores,close,3.810080,yildiz/s,0.262462,1,vm,2026-12-20T16:29:16
+kolektif_otegezegen,task_taskloop,G3-uzun.lcb,4,clang-18.1,cores,close,1.597850,yildiz/s,0.625841,1,vm,2026-12-20T16:29:25
